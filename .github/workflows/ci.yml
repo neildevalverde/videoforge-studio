@@ -1,0 +1,34 @@
+name: VideoForge CI Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build_and_test:
+    runs-on: windows-latest
+
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v3
+
+    - name: Setup Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: "3.11"
+        cache: 'pip'
+
+    - name: Install FFmpeg (Windows)
+      run: |
+        choco install ffmpeg -y
+
+    - name: Verify FFmpeg Installation
+      run: ffmpeg -version
+
+    - name: Run Engine Tests
+      run: |
+        # Placeholder para rodar os testes
+        # python test_engine.py
+        echo "Testes serão executados aqui futuramente."
