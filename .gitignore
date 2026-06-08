@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+pip-selfcheck.json
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# Project specific exclusions
+backups/
+output_*.mp4
+output_*.avi
+output_*.png
+dummy_test.mp4
+dummy_bg.png
+dummy_ovl.png
+output_trimmed.mp4
+output_montage.mp4
+output_capcut.mp4
+compressed_test.mp4
+
+# SQLite / Local storage
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.ini

@@ -1,0 +1,45 @@
+530: def __init__(self, signals, log_func):
+572: def init_ui(self):
+1034: def _log(self, msg):
+1037: def _reset_ui(self):
+1043: def _fmt_time(self, frames, fps):
+1050: def _update_info_bar(self):
+1064: def load_videos(self):
+1080: def _save_current_overlay_state(self):
+1087: def load_current_video(self):
+1155: def _show_frame(self, frame):
+1181: def _build_thumbnail_strip(self):
+1214: def prev_video(self):
+1221: def next_video(self):
+1228: def update_nav_buttons(self):
+1235: def toggle_play(self):
+1241: def _start_play(self):
+1254: def _stop_play(self):
+1262: def _next_frame(self):
+1281: def _on_scrub_start(self):
+1286: def _on_scrub_end(self):
+1293: def _on_scrub_move(self, value):
+1299: def _seek_to(self, frame_idx):
+1315: def update_sub_style(self):
+1335: def select_videos_folder(self):
+1344: def select_output_folder(self):
+1352: def select_final_folder(self):
+1360: def select_legendas_file(self):
+1370: def load_legendas_file(self, file_path):
+1413: def apply_manual_subtitle_to_all(self):
+1435: def import_background(self):
+1457: def import_overlay(self):
+1477: def remove_overlay(self):
+1489: def update_overlay_scale(self, value):
+1494: def on_overlay_drag_finished(self):
+1511: def show_background_only(self):
+1519: def on_mode_changed(self):
+1530: def on_area_selected(self, rect):
+1549: def clear_current_area(self):
+1568: def check_ready(self):
+1593: def keyPressEvent(self, event):
+1602: def load_settings(self):
+1685: def toggle_processing(self):
+1691: def start_processing(self):
+1713: def process_montage(self):
+1742: def overlay_video_on_background(self, video_path, output_path, background):

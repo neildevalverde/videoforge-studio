@@ -1,0 +1,11 @@
+2864         nav_items = [("🔍", "Detector"), ("🎬", "Montagem"), ("🖼", "Mídia"), ("✂", "Legendas")]
+2888         self.detector_tab = self.create_detector_tab()
+2889         self.tabs.addWidget(self.detector_tab)
+3003         # ── Page 0: Detector ─────────────────────────────
+3004         det_page, det_vl = _section("Detector")
+3045         labels = ["DETECTOR", "MONTAGEM", "MÍDIA", "LEGENDAS"]
+3053     def create_detector_tab(self):
+3079         det_splitter.setObjectName("DetectorSplitter")
+3293         if current == 0:  # Detector
+3304         if current == 0:  # Detector
+3935         /* Arrow nav buttons (prev/next on detector preview) */
